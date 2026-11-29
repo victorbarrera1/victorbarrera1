@@ -19,7 +19,7 @@ I build full-stack products and AI agents that real people use, from university 
 
 ### 🥇 1st place Chile · Dev3pack Global Hackathon 2026 · Remedio Seguro
 
-**Team Kizaso · Build Station Santiago · Prize: US$500 + accelerator program**
+**Build Station Santiago · Prize: US$500 + accelerator program**
 
 > A voice agent that buys medicines for older people, inside spending limits their family sets on Solana.
 
@@ -33,7 +33,7 @@ By 2028 Chile will have more people over 64 than children under 15. Older people
 
 `Solana` `Anchor (Rust)` `ElevenLabs` `Firecrawl` `Supabase` `TypeScript` `Vercel`
 
-Built in 3 days with [@sxbast1anCZ](https://github.com/sxbast1anCZ), [@kingrxben](https://github.com/kingrxben) and [@LucianoGonz](https://github.com/LucianoGonz).
+Built in 36 hours with [@sxbast1anCZ](https://github.com/sxbast1anCZ), [@kingrxben](https://github.com/kingrxben) and [@LucianoGonz](https://github.com/LucianoGonz).
 
 ---
 
@@ -50,13 +50,8 @@ Built in 3 days with [@sxbast1anCZ](https://github.com/sxbast1anCZ), [@kingrxben
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Savia](https://github.com/victorbarrera1/Salvia)** · [demo](https://desarrollo-virid.vercel.app) | Installable PWA to manage a greenhouse: crops, sensors, measurement history, charts and an admin module. Revocable sessions, per-owner isolation in every query, tests. | React · TypeScript · Express 5 · SQLite · TanStack Query · Vitest |
 | **[Act-IA + PassLink](https://github.com/victorbarrera1/docencia_ia_udp)** · [demo](https://docencia-ia-udp.vercel.app) | AI agents for university teaching (feedback on iterative assignments) and an anti-fraud attendance system, built with CREA-UDP for the *Fondo Estudiantil Talento IA*. | TypeScript · Python · PostgreSQL · Multi-agent |
 | **[TurnosChile](https://github.com/victorbarrera1/TurnosChile)** | Watches government appointment slots (Registro Civil, SII, SEREMI…) and emails you when one opens. | Next.js · Prisma · Supabase · Puppeteer · Resend |
-| **[MaldOps](https://github.com/victorbarrera1/maldOps)** | Platform for clients, sales and digital ad campaigns (Meta, Google, TikTok…) with a data layer ready to swap mocks for a real API. | Vite · Tailwind · Alpine.js |
-| **[Gestión Invernadero](https://github.com/victorbarrera1/gestion-invernadero)** | IoT telemetry and automation for greenhouses: sensors, irrigation and ventilation control, alerts. | ESP32 · Raspberry Pi · Arduino |
-| **[Web Crawler](https://github.com/victorbarrera1/WEB-CRAWLER)** · **[Empirical analysis](https://github.com/victorbarrera1/ANALISIS-EMPIRICO-Y-TEORICO)** | Data structures & algorithms labs. | Java |
-
 ---
 
 ## 🎤 Speaking
