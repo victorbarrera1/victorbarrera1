@@ -76,10 +76,10 @@ Built in 3 days with [@sxbast1anCZ](https://github.com/sxbast1anCZ), [@kingrxben
 **Data** PostgreSQL · Supabase · pgvector · SQLite<br>
 **AI** RAG · Ollama · Qwen · voice agents (ElevenLabs) · YOLOv8 · web scraping (Puppeteer, Firecrawl)<br>
 **Web3** Solana · Anchor<br>
-**Infra** Vercel · Docker · Dokku · GitLab CI · GitHub Actions · IoT (ESP32, Raspberry Pi)
+**Infra** Vercel · Docker · Dokku · GitLab CI · GitHub Actions · 
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,rust,react,nextjs,astro,vite,tailwind,nodejs,express,cloudflare,postgres,supabase,prisma,sqlite,docker,vercel,gitlab,git,raspberrypi,arduino&perline=12" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,rust,react,nextjs,astro,vite,tailwind,nodejs,express,cloudflare,postgres,supabase,prisma,sqlite,docker,vercel,gitlab,git&perline=12" alt="Tech stack icons" />
 </p>
 
 **Languages spoken** Spanish (native) · English (advanced) · Portuguese (basic)
