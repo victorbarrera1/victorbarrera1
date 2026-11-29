@@ -1,6 +1,6 @@
 <div align="center">
 
-# Victor Barrera Jorquera
+# Victor Barrera 
 
 **Computer Science & Telecommunications Engineering student @ UDP** · Founder of **DokiHardware**<br>
 I build full-stack products and AI agents that real people use, from university chatbots to pharmacy e-commerce.<br>
@@ -65,7 +65,7 @@ Built in 36 hours with [@sxbast1anCZ](https://github.com/sxbast1anCZ), [@kingrxb
 
 ## 🧰 Stack
 
-**Languages** TypeScript · JavaScript · Python · Java · C++ · Rust (Anchor) · SQL<br>
+**Languages** TypeScript · JavaScript · Python · Java · C++  · SQL<br>
 **Frontend** React · Next.js · Astro · Vite · Tailwind CSS · TanStack<br>
 **Backend** Node.js · Express · Cloudflare Workers · REST APIs · Prisma<br>
 **Data** PostgreSQL · Supabase · pgvector · SQLite<br>
@@ -74,7 +74,7 @@ Built in 36 hours with [@sxbast1anCZ](https://github.com/sxbast1anCZ), [@kingrxb
 **Infra** Vercel · Docker · Dokku · GitLab CI · GitHub Actions · 
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,rust,react,nextjs,astro,vite,tailwind,nodejs,express,cloudflare,postgres,supabase,prisma,sqlite,docker,vercel,gitlab,git&perline=12" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,react,nextjs,astro,vite,tailwind,nodejs,express,cloudflare,postgres,supabase,prisma,sqlite,docker,vercel,gitlab,git&perline=12" alt="Tech stack icons" />
 </p>
 
 **Languages spoken** Spanish (native) · English (advanced) · Portuguese (basic)
