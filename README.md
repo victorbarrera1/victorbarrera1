@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/victorbarrera1/victorbarrera1/output/jumper-dark.svg">
+  <img alt="Animated contribution graph: a pixel robot hops across my last year of contributions" src="https://raw.githubusercontent.com/victorbarrera1/victorbarrera1/output/jumper.svg" width="100%">
+</picture>
+
 <div align="center">
 
 # Victor Barrera 
