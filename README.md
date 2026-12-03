@@ -17,7 +17,7 @@ Agente de voz que compra remedios para personas mayores dentro de los límites q
 <a href="https://github.com/sxbast1anCZ/dev3pack-hackathon"><img src="https://img.shields.io/badge/REPO-dev3pack--hackathon-e6e9ee?style=flat-square&labelColor=2a2e34" alt="Repositorio" /></a>
 <a href="https://app.dev3pack.xyz/hackathon/projects/jx79e26qw14dyvwxbmwcrc5d8x8k4xhb"><img src="https://img.shields.io/badge/DEV3PACK-proyecto-e6e9ee?style=flat-square&labelColor=2a2e34" alt="Página del proyecto en Dev3pack" /></a>
 
-`Solana · Anchor` `ElevenLabs` `Firecrawl` `Supabase` `TypeScript` `Vercel` · Equipo Kizaso con [@sxbast1anCZ](https://github.com/sxbast1anCZ), [@kingrxben](https://github.com/kingrxben) y [@LucianoGonz](https://github.com/LucianoGonz).
+`Solana · Anchor` `ElevenLabs` `Firecrawl` `Supabase` `TypeScript` `Vercel` · Equipo con [@sxbast1anCZ](https://github.com/sxbast1anCZ), [@kingrxben](https://github.com/kingrxben) y [@LucianoGonz](https://github.com/LucianoGonz).
 
 <br />
 
@@ -32,16 +32,13 @@ Agente de voz que compra remedios para personas mayores dentro de los límites q
 
 <img src="./assets/proyectos.svg" width="100%" alt="Más proyectos: Savia, PWA de invernadero; Act-IA y PassLink, agentes de IA para docencia; TurnosChile, monitor de horas para trámites; MaldOps, gestión de campañas; Invernadero IoT; laboratorios de estructuras de datos en Java." />
 
-<a href="https://desarrollo-virid.vercel.app"><img src="https://img.shields.io/badge/SAVIA-demo-f2b84b?style=flat-square&labelColor=2a2e34" alt="Savia: demo" /></a>
 <a href="https://docencia-ia-udp.vercel.app"><img src="https://img.shields.io/badge/ACT--IA-demo-f2b84b?style=flat-square&labelColor=2a2e34" alt="Act-IA: demo" /></a>
-<a href="https://github.com/victorbarrera1/TurnosChile"><img src="https://img.shields.io/badge/TURNOSCHILE-repo-e6e9ee?style=flat-square&labelColor=2a2e34" alt="TurnosChile: repositorio" /></a>
 <a href="https://github.com/victorbarrera1/maldOps"><img src="https://img.shields.io/badge/MALDOPS-repo-e6e9ee?style=flat-square&labelColor=2a2e34" alt="MaldOps: repositorio" /></a>
-<a href="https://github.com/victorbarrera1/gestion-invernadero"><img src="https://img.shields.io/badge/INVERNADERO-repo-e6e9ee?style=flat-square&labelColor=2a2e34" alt="Invernadero IoT: repositorio" /></a>
 <a href="https://github.com/victorbarrera1/WEB-CRAWLER"><img src="https://img.shields.io/badge/EDA-repo-e6e9ee?style=flat-square&labelColor=2a2e34" alt="EDA en Java: repositorio" /></a>
 
 <br />
 
-<img src="./assets/recorrido.svg" width="100%" alt="Recorrido: noviembre 2026, primer lugar Chile en Dev3pack; julio 2026, pitch en el Seminario IA y Tecnologías Disruptivas; desde abril 2026, creador del Asistente EIT UDP; desde 2025, Ingeniería Civil en Informática y Telecomunicaciones en la UDP; desde 2024, fundador de DokiHardware; 2024 a 2025, AI model trainer en Outlier." />
+<img src="./assets/recorrido.svg" width="100%" alt="Recorrido: noviembre 2026, primer lugar Chile en Dev3pack; julio 2026, pitch en el Seminario IA y Tecnologías Disruptivas; desde abril 2026, creador del Asistente EIT UDP; desde 2025, Ingeniería Civil en Informática y Telecomunicaciones en la UDP; desde 2020, fundador de DokiHardware; 2024 a 2025, AI model trainer en Outlier." />
 
 <br />
 
