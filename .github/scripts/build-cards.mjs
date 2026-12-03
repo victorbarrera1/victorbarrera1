@@ -278,60 +278,6 @@ const cards = {};
   );
 }
 
-// ---------- more projects ----------
-{
-  const items = [
-    {
-      id: "M-01",
-      status: { live: true, text: "DEMO" },
-      title: "SAVIA",
-      text: "PWA para gestionar un invernadero: cultivos, sensores, historial y gráficos. Sesiones revocables y tests.",
-      stack: "React · Express 5 · SQLite",
-    },
-    {
-      id: "M-02",
-      status: { live: true, text: "DEMO" },
-      title: "ACT-IA + PASSLINK",
-      text: "Agentes de IA para la docencia (feedback en entregas) y asistencia anti-fraude, con CREA-UDP.",
-      stack: "TypeScript · Python · Multi-agente",
-    },
-    {
-      id: "M-03",
-      status: { live: false, text: "REPO" },
-      title: "TURNOSCHILE",
-      text: "Vigila horas en Registro Civil, SII o SEREMI y te avisa por correo cuando se libera una.",
-      stack: "Next.js · Prisma · Puppeteer",
-    },
-    {
-      id: "M-04",
-      status: { live: false, text: "REPO" },
-      title: "MALDOPS",
-      text: "Clientes, ventas y campañas de ads (Meta, Google, TikTok) con capa de datos lista para API real.",
-      stack: "Vite · Tailwind · Alpine.js",
-    },
-    {
-      id: "M-05",
-      status: { live: false, text: "REPO" },
-      title: "INVERNADERO IOT",
-      text: "Telemetría y control de riego y ventilación con sensores y alertas fuera de rango.",
-      stack: "ESP32 · Raspberry Pi · Arduino",
-    },
-    {
-      id: "M-06",
-      status: { live: false, text: "REPO" },
-      title: "EDA EN JAVA",
-      text: "Web crawler y análisis empírico vs. teórico de estructuras de datos y algoritmos.",
-      stack: "Java",
-    },
-  ];
-  const boxH = 146;
-  cards.proyectos = svg(
-    64 + 2 * boxH + 16 + 32,
-    "Más proyectos: Savia, PWA de invernadero; Act-IA y PassLink, agentes de IA para docencia; TurnosChile, monitor de horas para trámites; MaldOps, gestión de campañas; Invernadero IoT; laboratorios de estructuras de datos en Java.",
-    heading(46, "MÁS PROYECTOS", "M-01 → M-06") + "\n" + grid(3, items, 60, boxH),
-  );
-}
-
 // ---------- path (changelog) ----------
 {
   const rows = [

@@ -30,14 +30,6 @@ Agente de voz que compra remedios para personas mayores dentro de los límites q
 
 <br />
 
-<img src="./assets/proyectos.svg" width="100%" alt="Más proyectos: Savia, PWA de invernadero; Act-IA y PassLink, agentes de IA para docencia; TurnosChile, monitor de horas para trámites; MaldOps, gestión de campañas; Invernadero IoT; laboratorios de estructuras de datos en Java." />
-
-<a href="https://docencia-ia-udp.vercel.app"><img src="https://img.shields.io/badge/ACT--IA-demo-f2b84b?style=flat-square&labelColor=2a2e34" alt="Act-IA: demo" /></a>
-<a href="https://github.com/victorbarrera1/maldOps"><img src="https://img.shields.io/badge/MALDOPS-repo-e6e9ee?style=flat-square&labelColor=2a2e34" alt="MaldOps: repositorio" /></a>
-<a href="https://github.com/victorbarrera1/WEB-CRAWLER"><img src="https://img.shields.io/badge/EDA-repo-e6e9ee?style=flat-square&labelColor=2a2e34" alt="EDA en Java: repositorio" /></a>
-
-<br />
-
 <img src="./assets/recorrido.svg" width="100%" alt="Recorrido: noviembre 2026, primer lugar Chile en Dev3pack; julio 2026, pitch en el Seminario IA y Tecnologías Disruptivas; desde abril 2026, creador del Asistente EIT UDP; desde 2025, Ingeniería Civil en Informática y Telecomunicaciones en la UDP; desde 2020, fundador de DokiHardware; 2024 a 2025, AI model trainer en Outlier." />
 
 <br />
