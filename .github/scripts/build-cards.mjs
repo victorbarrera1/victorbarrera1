@@ -116,49 +116,95 @@ const cards = {};
   );
 }
 
-// ---------- hackathon (animated terminal) ----------
+// ---------- hackathon (animated demo) ----------
 {
-  // [prefix, text, class for text]; each line appears in turn, then the loop restarts.
-  const LOG = [
-    ["$", "remedio-seguro --politica invitado", "d"],
-    ["voz", '"Necesito mi losartán"', ""],
-    ["tool", 'search_prices("losartán 50 mg")', "d"],
-    ["", "Cruz Verde      $1.890   ✓ con stock", "a"],
-    ["", "Salcobrand      $2.287   +21%", "d"],
-    ["tool", "propose_purchase → Cruz Verde · $1.890", "d"],
-    ["voz", '"¿Lo compro?"  →  "Sí"', ""],
-    ["solana", "agent_pay · 8/8 reglas de la familia ✓", ""],
-    ["tx", "5h2hEx…dWuA · devnet · PAGADO", "a"],
+  // Left: the voice call. Right: the Solana program checking the family's rules.
+  const T = 14; // seconds per loop
+  const at = {}; // class name → % when it appears
+  const show = (cls, pct) => (at[cls] = pct);
+
+  const L = { x: 32, y: 64, w: 456, h: 276 }; // voice panel
+  const R = { x: 524, y: 64, w: 284, h: 276 }; // solana panel
+  const lx = L.x + 16;
+  const lr = L.x + L.w - 16;
+
+  let b = `<text class="a h" x="32" y="46">HACKATÓN · 1ER LUGAR CHILE</text>
+<text class="d h" x="${W - 32}" y="46" text-anchor="end">DEV3PACK GLOBAL HACKATHON · 27–29 NOV 2026</text>`;
+
+  // voice panel
+  b += `<rect class="ln" x="${L.x}" y="${L.y}" width="${L.w}" height="${L.h}"/>
+<text class="d h" x="${lx}" y="${L.y + 22}">VOZ · AGENTE ELEVENLABS</text>
+<text class="d h" x="${lr - 14}" y="${L.y + 22}" text-anchor="end">EN LLAMADA</text><circle class="live" cx="${lr - 4}" cy="${L.y + 19}" r="4" fill="${ACC}"/>`;
+
+  const wave = (x, y) => {
+    const hs = [10, 18, 24, 14, 20];
+    return `<g>${hs.map((h, i) => `<rect class="w" x="${x + i * 6}" y="${y - h / 2}" width="3" height="${h}" fill="${ACC}"/>`).join("")}</g>`;
+  };
+  // The person speaks: a filled pill on the right with a voice wave.
+  const person = (cls, y, text, w) => {
+    const x = lr - w;
+    return `<g class="s ${cls}">${wave(x - 38, y + 15)}<rect x="${x}" y="${y}" width="${w}" height="30" rx="15" fill="${ACC}"/><text class="k" x="${x + w / 2}" y="${y + 19.5}" text-anchor="middle" style="font-size:12.5px;font-weight:600">${esc(text)}</text></g>`;
+  };
+  // The agent answers: an outlined pill on the left.
+  const agent = (cls, y, text, w) =>
+    `<g class="s ${cls}"><rect class="ln" x="${lx}" y="${y}" width="${w}" height="30" rx="15"/><text x="${lx + 18}" y="${y + 19.5}" style="font-size:12px">${esc(text)}</text></g>`;
+
+  b += person("p1", L.y + 36, "Necesito mi losartán", 196);
+  show("p1", 4);
+  b += agent("g1", L.y + 76, "Comparo precios con stock…", 236);
+  show("g1", 12);
+  b += `<g class="s o1"><rect class="al" x="${lx}" y="${L.y + 116}" width="${lr - lx}" height="30"/>
+<text class="c" x="${lx + 14}" y="${L.y + 136}" style="font-size:14px">Cruz Verde</text>
+<text class="a c" x="${lx + 250}" y="${L.y + 136}" text-anchor="end" style="font-size:14px">$1.890</text>
+<text class="a" x="${lr - 14}" y="${L.y + 135}" text-anchor="end" style="font-size:11.5px">✓ con stock</text></g>
+<g class="s o2"><text class="d" x="${lx + 14}" y="${L.y + 166}" style="font-size:12px">Salcobrand</text>
+<text class="d" x="${lx + 250}" y="${L.y + 166}" text-anchor="end" style="font-size:12px">$2.287</text>
+<text class="d" x="${lr - 14}" y="${L.y + 166}" text-anchor="end" style="font-size:11.5px">+21%</text></g>`;
+  show("o1", 20);
+  show("o2", 23);
+  b += agent("g2", L.y + 182, "Cruz Verde, $1.890. ¿Lo compro?", 280);
+  show("g2", 31);
+  b += person("p2", L.y + 226, "Sí", 90);
+  show("p2", 40);
+
+  // arrow between the panels
+  const ay = L.y + L.h / 2;
+  b += `<g class="s ar"><line class="al" x1="${L.x + L.w + 6}" y1="${ay}" x2="${R.x - 6}" y2="${ay}"/><path class="al" d="M${R.x - 12} ${ay - 5}L${R.x - 6} ${ay}L${R.x - 12} ${ay + 5}"/></g>`;
+  show("ar", 44);
+
+  // solana panel: the 8 rules the program checks before every payment
+  const rules = [
+    "política no pausada",
+    "agente autorizado",
+    "farmacia permitida",
+    "medicamento permitido",
+    "monto mayor a cero",
+    "bajo el tope por compra",
+    "dentro del presupuesto",
+    "saldo mínimo en el vault",
   ];
-  const T = 13; // seconds per loop
-  const start = 6; // % before the first line
-  const step = 7.5; // % between lines
-  let style = `.s{opacity:0;animation:${T}s linear infinite}`;
-  LOG.forEach((_, i) => {
-    const on = start + i * step;
-    style += `.l${i}{animation-name:l${i}}@keyframes l${i}{0%,${on}%{opacity:0}${on + 1.5}%,93%{opacity:1}97%,100%{opacity:0}}`;
+  const rx = R.x + 16;
+  const rr = R.x + R.w - 16;
+  b += `<rect class="ln" x="${R.x}" y="${R.y}" width="${R.w}" height="${R.h}"/>
+<text class="d h" x="${rx}" y="${R.y + 22}">PROGRAMA SOLANA · 8 REGLAS</text>`;
+  rules.forEach((rule, i) => {
+    const y = R.y + 46 + i * 19;
+    b += `<text class="d" x="${rx}" y="${y}" style="font-size:11px">${esc(rule)}</text><text class="a s r${i}" x="${rr}" y="${y}" text-anchor="end" style="font-size:12px">✓</text>`;
+    show(`r${i}`, 48 + i * 2.6);
   });
-  const w = [32, 300];
-  let b = heading(46, "HACKATÓN · 1ER LUGAR CHILE", "", W - 32 - 330) +
-    `<text class="d h" x="${W - 32}" y="46" text-anchor="end">DEV3PACK GLOBAL HACKATHON · 27–29 NOV 2026</text>
-<text class="c" x="32" y="86" style="font-size:30px;letter-spacing:.5px">REMEDIO <tspan class="a">SEGURO</tspan></text>`;
-  wrap("Un agente de voz compra remedios para personas mayores, dentro de los límites que su familia fija en Solana. Si engañan a la IA, igual no puede pagar fuera de la política: las reglas viven on-chain.", 108).forEach(
-    (l, i) => (b += `<text x="32" y="${110 + i * 15}" style="font-size:10.5px">${esc(l)}</text>`),
-  );
-  // terminal
-  const ty = 146;
-  const th = 44 + LOG.length * 17;
-  b += `<rect class="ln" x="32" y="${ty}" width="776" height="${th}"/>
-<rect x="32" y="${ty}" width="776" height="20" fill="rgba(230,233,238,.06)"/>
-<circle cx="46" cy="${ty + 10}" r="3.5" fill="${ACC}"/><circle cx="58" cy="${ty + 10}" r="3.5" fill="${DIM}"/><circle cx="70" cy="${ty + 10}" r="3.5" fill="${DIM}"/>
-<text class="d h" x="${W - 44}" y="${ty + 14}" text-anchor="end" style="font-size:8.5px">VOZ → PRECIOS → CONFIRMACIÓN → PAGO EN SOLANA</text>`;
-  LOG.forEach(([p, t, c], i) => {
-    const y = ty + 40 + i * 17;
-    b += `<g class="s l${i}"><text class="a" x="48" y="${y}" style="font-size:11px">${esc(p)}</text><text class="${c}" x="${w[0] + 92}" y="${y}" style="font-size:11.5px">${esc(t)}</text></g>`;
-  });
-  b += `<text class="a cur" x="48" y="${ty + 40 + LOG.length * 17}" style="font-size:11px">▌</text>`;
-  // facts strip
-  const fy = ty + th + 14;
+  const by = R.y + 46 + rules.length * 19 + 6;
+  b += `<text class="d h" x="${rx}" y="${by}">PRESUPUESTO DEL MES</text>
+<rect x="${rx}" y="${by + 7}" width="${rr - rx}" height="7" fill="rgba(230,233,238,.12)"/>
+<rect class="bud" x="${rx}" y="${by + 7}" width="${rr - rx}" height="7" fill="${ACC}"/>
+<g class="s pay"><rect x="${rx}" y="${by + 22}" width="${rr - rx}" height="34" fill="${ACC}"/>
+<text class="k" x="${rx + 10}" y="${by + 36}" style="font-size:11px;font-weight:700">PAGADO · devnet</text>
+<text class="k" x="${rx + 10}" y="${by + 50}" style="font-size:10.5px">tx 5h2hEx…dWuA</text>
+<text class="k" x="${rr - 10}" y="${by + 44}" text-anchor="end" style="font-size:14px">✓</text></g>`;
+  show("pay", 74);
+
+  // tagline + facts strip
+  const fy = L.y + L.h + 34;
+  b += `<text class="d h" x="32" y="${L.y + L.h + 20}">LA IA PROPONE · LA FAMILIA PONE LAS REGLAS · SOLANA LAS HACE CUMPLIR</text>`;
   const facts = [
     ["PREMIO", "US$500 + aceleradora"],
     ["EQUIPO", "Kizaso · 4 personas"],
@@ -172,9 +218,21 @@ const cards = {};
     if (i) b += `<line class="dl" x1="${x}" y1="${fy}" x2="${x}" y2="${fy + 44}"/>`;
     b += `<text class="d h" x="${x + 12}" y="${fy + 16}" style="font-size:8.5px">${k}</text><text x="${x + 12}" y="${fy + 34}" style="font-size:11.5px">${esc(v)}</text>`;
   });
+
+  let style = `.s{opacity:0;animation:${T}s linear infinite}`;
+  for (const [cls, p] of Object.entries(at)) {
+    style += `.${cls}{animation-name:k${cls}}@keyframes k${cls}{0%,${p}%{opacity:0}${p + 1.5}%,93%{opacity:1}97%,100%{opacity:0}}`;
+  }
+  style += `.bud{transform-box:fill-box;transform-origin:left;animation:bud ${T}s linear infinite}
+@keyframes bud{0%,73%{transform:scaleX(.58)}78%,100%{transform:scaleX(.7)}}
+.w{transform-box:fill-box;transform-origin:center;animation:wv .5s ease-in-out infinite alternate}
+.w:nth-child(2){animation-delay:-.2s}.w:nth-child(3){animation-delay:-.35s}.w:nth-child(4){animation-delay:-.1s}.w:nth-child(5){animation-delay:-.3s}
+@keyframes wv{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.live{animation:lv 1.2s steps(1) infinite}@keyframes lv{50%{opacity:.25}}`;
+
   cards.hackathon = svg(
     fy + 44 + 32,
-    "Primer lugar en Chile en la Dev3pack Global Hackathon, 27 al 29 de noviembre de 2026, con Remedio Seguro: un agente de voz pide losartán, compara Cruz Verde (1.890 pesos) y Salcobrand (2.287), propone Cruz Verde, recibe un sí y paga en Solana devnet tras revisar las 8 reglas de la familia. Premio: 500 dólares y aceleradora.",
+    "Demo de Remedio Seguro, primer lugar en Chile en la Dev3pack Global Hackathon 2026: la persona pide losartán por voz, el agente compara Cruz Verde (1.890 pesos, con stock) y Salcobrand (2.287), pregunta si comprar en Cruz Verde, recibe un sí, y el programa en Solana revisa sus 8 reglas antes de pagar en devnet. Premio: 500 dólares y aceleradora.",
     b,
     style,
   );
