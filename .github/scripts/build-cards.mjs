@@ -88,7 +88,7 @@ const cards = {};
     ["WEB", "dokihardware.cl"],
   ];
   const facts = [
-    ["FORMACIÓN", "UDP · Inf. y Telecom"],
+    ["FORMACIÓN", "Ing. Civil Inf. · UDP"],
     ["PAÍS", "Santiago, Chile"],
     ["AHORA", "DokiHardware · EIT"],
     ["LOGRO", "1° Chile · Dev3pack 2026"],
