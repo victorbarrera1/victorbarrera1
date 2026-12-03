@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="366" viewBox="0 0 840 366" role="img" aria-label="Recorrido: noviembre 2026, primer lugar Chile en Dev3pack; julio 2026, pitch en el Seminario IA y Tecnologías Disruptivas; desde abril 2026, creador del Asistente EIT UDP; desde 2025, Ingeniería Civil en Informática y Telecomunicaciones en la UDP; desde 2024, fundador de DokiHardware; 2024 a 2025, AI model trainer en Outlier.">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="366" viewBox="0 0 840 366" role="img" aria-label="Recorrido: noviembre 2026, primer lugar Chile en Dev3pack; julio 2026, pitch en el Seminario IA y Tecnologías Disruptivas; desde abril 2026, creador del Asistente EIT UDP; desde 2025, Ingeniería Civil en Informática y Telecomunicaciones en la UDP; desde 2020, fundador de DokiHardware; 2024 a 2025, AI model trainer en Outlier.">
 <style>
 text{white-space:pre;font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;fill:#e6e9ee}
 .c{font-family:'IBM Plex Sans Condensed','Roboto Condensed','Arial Narrow',Arial,sans-serif;font-weight:700}
@@ -26,10 +26,10 @@ text{white-space:pre;font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Men
 <text class="a" x="44" y="226" style="font-size:10.5px">v2025</text><text x="124" y="226" style="font-size:10px">2025 – hoy</text>
 <text class="c" x="262" y="226" style="font-size:13.5px;font-weight:600">UDP · Ing. Civil en Informática y Telecomunicaciones</text>
 <text class="d" x="262" y="241" style="font-size:10px">Universidad Diego Portales, Santiago.</text><line class="dl" x1="32" y1="250" x2="808" y2="250"/>
-<text class="a" x="44" y="268" style="font-size:10.5px">v2024.06</text><text x="124" y="268" style="font-size:10px">2024 – hoy</text>
-<text class="c" x="262" y="268" style="font-size:13.5px;font-weight:600">DokiHardware · fundador y desarrollador</text>
-<text class="d" x="262" y="283" style="font-size:10px">Sitios para negocios locales + diagnóstico y reparación de hardware.</text><line class="dl" x1="32" y1="292" x2="808" y2="292"/>
-<text class="a" x="44" y="310" style="font-size:10.5px">v2024.01</text><text x="124" y="310" style="font-size:10px">ene 2024 – jul 2025</text>
-<text class="c" x="262" y="310" style="font-size:13.5px;font-weight:600">Outlier · AI model trainer</text>
-<text class="d" x="262" y="325" style="font-size:10px">Fine-tuning y evaluación de LLMs multilingües (inglés y portugués → español).</text>
+<text class="a" x="44" y="268" style="font-size:10.5px">v2024.01</text><text x="124" y="268" style="font-size:10px">ene 2024 – jul 2025</text>
+<text class="c" x="262" y="268" style="font-size:13.5px;font-weight:600">Outlier · AI model trainer</text>
+<text class="d" x="262" y="283" style="font-size:10px">Fine-tuning y evaluación de LLMs multilingües (inglés y portugués → español).</text><line class="dl" x1="32" y1="292" x2="808" y2="292"/>
+<text class="a" x="44" y="310" style="font-size:10.5px">v2020</text><text x="124" y="310" style="font-size:10px">2020 – hoy</text>
+<text class="c" x="262" y="310" style="font-size:13.5px;font-weight:600">DokiHardware · fundador y desarrollador</text>
+<text class="d" x="262" y="325" style="font-size:10px">Sitios para negocios locales + diagnóstico y reparación de hardware.</text>
 </svg>

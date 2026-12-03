@@ -285,8 +285,8 @@ const cards = {};
     ["v2026.07", "jul 2026", "Pitch · Seminario IA y Tecnologías Disruptivas", "Representé a Ingeniería UDP en el Reto de Pitch (Nodo Zero, MBA USACH)."],
     ["v2026.04", "abr 2026 – hoy", "Asistente virtual EIT UDP · creador", "RAG on-premise con Qwen 2.5 + BGE-M3, proyectado para 1.000+ estudiantes."],
     ["v2025", "2025 – hoy", "UDP · Ing. Civil en Informática y Telecomunicaciones", "Universidad Diego Portales, Santiago."],
-    ["v2024.06", "2024 – hoy", "DokiHardware · fundador y desarrollador", "Sitios para negocios locales + diagnóstico y reparación de hardware."],
     ["v2024.01", "ene 2024 – jul 2025", "Outlier · AI model trainer", "Fine-tuning y evaluación de LLMs multilingües (inglés y portugués → español)."],
+    ["v2020", "2020 – hoy", "DokiHardware · fundador y desarrollador", "Sitios para negocios locales + diagnóstico y reparación de hardware."],
   ];
   const top = 60;
   const rh = 42;
@@ -302,7 +302,7 @@ const cards = {};
   });
   cards.recorrido = svg(
     top + 22 + rows.length * rh + 32,
-    "Recorrido: noviembre 2026, primer lugar Chile en Dev3pack; julio 2026, pitch en el Seminario IA y Tecnologías Disruptivas; desde abril 2026, creador del Asistente EIT UDP; desde 2025, Ingeniería Civil en Informática y Telecomunicaciones en la UDP; desde 2024, fundador de DokiHardware; 2024 a 2025, AI model trainer en Outlier.",
+    "Recorrido: noviembre 2026, primer lugar Chile en Dev3pack; julio 2026, pitch en el Seminario IA y Tecnologías Disruptivas; desde abril 2026, creador del Asistente EIT UDP; desde 2025, Ingeniería Civil en Informática y Telecomunicaciones en la UDP; desde 2020, fundador de DokiHardware; 2024 a 2025, AI model trainer en Outlier.",
     b,
   );
 }
