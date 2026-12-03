@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="404" viewBox="0 0 840 404" role="img" aria-label="Más proyectos: Savia, PWA de invernadero; Act-IA y PassLink, agentes de IA para docencia; TurnosChile, monitor de horas para trámites; MaldOps, gestión de campañas; Invernadero IoT; laboratorios de estructuras de datos en Java.">
+<style>
+text{white-space:pre;font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;fill:#e6e9ee}
+.c{font-family:'IBM Plex Sans Condensed','Roboto Condensed','Arial Narrow',Arial,sans-serif;font-weight:700}
+.d{fill:rgba(230,233,238,.55)}.a{fill:#f2b84b}.k{fill:#14161a}
+.h{font-size:9px;letter-spacing:1.6px}
+.ln{fill:none;stroke:#e6e9ee;stroke-width:1.5}.al{fill:none;stroke:#f2b84b;stroke-width:1.5}
+.dl{fill:none;stroke:rgba(230,233,238,.55);stroke-width:1}.dash{fill:none;stroke:rgba(230,233,238,.55);stroke-width:1;stroke-dasharray:3 4}
+.cur{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}</style>
+<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="rgba(230,233,238,.06)"/></pattern></defs>
+<rect width="840" height="404" fill="#1d2024"/><rect width="840" height="404" fill="url(#g)"/>
+<rect class="ln" x="16" y="16" width="808" height="372"/>
+<text class="a h" x="32" y="46">MÁS PROYECTOS<tspan class="d"> · M-01 → M-06</tspan></text>
+<line class="dash" x1="230.3" y1="43" x2="808" y2="43"/>
+<rect class="ln" x="32" y="60" width="248" height="146"/>
+<text class="d h" x="44" y="78" style="font-size:8.5px">M-01</text>
+<text class="a h" x="268" y="78" text-anchor="end" style="font-size:8.5px">● DEMO</text>
+<text class="c" x="44" y="102" style="font-size:18px;letter-spacing:.4px">SAVIA</text><text x="44" y="122" style="font-size:10.5px">PWA para gestionar un invernadero:</text><text x="44" y="136" style="font-size:10.5px">cultivos, sensores, historial y</text><text x="44" y="150" style="font-size:10.5px">gráficos. Sesiones revocables y</text><text x="44" y="164" style="font-size:10.5px">tests.</text><line class="dash" x1="44" y1="178" x2="268" y2="178"/>
+<text class="d" x="44" y="194" style="font-size:10px">React · Express 5 · SQLite</text>
+<rect class="ln" x="296" y="60" width="248" height="146"/>
+<text class="d h" x="308" y="78" style="font-size:8.5px">M-02</text>
+<text class="a h" x="532" y="78" text-anchor="end" style="font-size:8.5px">● DEMO</text>
+<text class="c" x="308" y="102" style="font-size:18px;letter-spacing:.4px">ACT-IA + PASSLINK</text><text x="308" y="122" style="font-size:10.5px">Agentes de IA para la docencia</text><text x="308" y="136" style="font-size:10.5px">(feedback en entregas) y asistencia</text><text x="308" y="150" style="font-size:10.5px">anti-fraude, con CREA-UDP.</text><line class="dash" x1="308" y1="178" x2="532" y2="178"/>
+<text class="d" x="308" y="194" style="font-size:10px">TypeScript · Python · Multi-agente</text>
+<rect class="ln" x="560" y="60" width="248" height="146"/>
+<text class="d h" x="572" y="78" style="font-size:8.5px">M-03</text>
+<text class="d h" x="796" y="78" text-anchor="end" style="font-size:8.5px">○ REPO</text>
+<text class="c" x="572" y="102" style="font-size:18px;letter-spacing:.4px">TURNOSCHILE</text><text x="572" y="122" style="font-size:10.5px">Vigila horas en Registro Civil, SII</text><text x="572" y="136" style="font-size:10.5px">o SEREMI y te avisa por correo</text><text x="572" y="150" style="font-size:10.5px">cuando se libera una.</text><line class="dash" x1="572" y1="178" x2="796" y2="178"/>
+<text class="d" x="572" y="194" style="font-size:10px">Next.js · Prisma · Puppeteer</text>
+<rect class="ln" x="32" y="222" width="248" height="146"/>
+<text class="d h" x="44" y="240" style="font-size:8.5px">M-04</text>
+<text class="d h" x="268" y="240" text-anchor="end" style="font-size:8.5px">○ REPO</text>
+<text class="c" x="44" y="264" style="font-size:18px;letter-spacing:.4px">MALDOPS</text><text x="44" y="284" style="font-size:10.5px">Clientes, ventas y campañas de ads</text><text x="44" y="298" style="font-size:10.5px">(Meta, Google, TikTok) con capa de</text><text x="44" y="312" style="font-size:10.5px">datos lista para API real.</text><line class="dash" x1="44" y1="340" x2="268" y2="340"/>
+<text class="d" x="44" y="356" style="font-size:10px">Vite · Tailwind · Alpine.js</text>
+<rect class="ln" x="296" y="222" width="248" height="146"/>
+<text class="d h" x="308" y="240" style="font-size:8.5px">M-05</text>
+<text class="d h" x="532" y="240" text-anchor="end" style="font-size:8.5px">○ REPO</text>
+<text class="c" x="308" y="264" style="font-size:18px;letter-spacing:.4px">INVERNADERO IOT</text><text x="308" y="284" style="font-size:10.5px">Telemetría y control de riego y</text><text x="308" y="298" style="font-size:10.5px">ventilación con sensores y alertas</text><text x="308" y="312" style="font-size:10.5px">fuera de rango.</text><line class="dash" x1="308" y1="340" x2="532" y2="340"/>
+<text class="d" x="308" y="356" style="font-size:10px">ESP32 · Raspberry Pi · Arduino</text>
+<rect class="ln" x="560" y="222" width="248" height="146"/>
+<text class="d h" x="572" y="240" style="font-size:8.5px">M-06</text>
+<text class="d h" x="796" y="240" text-anchor="end" style="font-size:8.5px">○ REPO</text>
+<text class="c" x="572" y="264" style="font-size:18px;letter-spacing:.4px">EDA EN JAVA</text><text x="572" y="284" style="font-size:10.5px">Web crawler y análisis empírico vs.</text><text x="572" y="298" style="font-size:10.5px">teórico de estructuras de datos y</text><text x="572" y="312" style="font-size:10.5px">algoritmos.</text><line class="dash" x1="572" y1="340" x2="796" y2="340"/>
+<text class="d" x="572" y="356" style="font-size:10px">Java</text>
+</svg>

@@ -125,6 +125,7 @@ const SH = SPRITE.length * PX;
 const THEMES = {
   light: { file: "jumper.svg", cells: ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"], flash: "#f5c542" },
   dark: { file: "jumper-dark.svg", cells: ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"], flash: "#f5c542" },
+  card: { file: "actividad.svg", card: true, cells: ["#2a2e34", "#0e4429", "#006d32", "#26a641", "#39d353"], flash: "#f2b84b" },
 };
 
 function render(theme) {
@@ -142,8 +143,28 @@ function render(theme) {
   });
   const flashEnd = ((1.4 / T) * 100).toFixed(3);
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="${calendar.totalContributions} contributions in the last year, with a pixel robot hopping across the graph">
+  // The card theme frames the graph like the other README cards (build-cards.mjs).
+  const CW = 840;
+  const s = theme.card ? (CW - 64) / width : 1;
+  const W = theme.card ? CW : width;
+  const GY = 84; // y of the top row of cells inside the card
+  const H = theme.card ? Math.round(GY + 7 * PITCH * s + 36) : height;
+  const label = theme.card
+    ? `Actividad: ${calendar.totalContributions} contribuciones en GitHub en el último año, con un robot pixelado que salta por el calendario`
+    : `${calendar.totalContributions} contributions in the last year, with a pixel robot hopping across the graph`;
+  const open = theme.card
+    ? `<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="rgba(230,233,238,.06)"/></pattern></defs>
+<rect width="${W}" height="${H}" fill="#1d2024"/><rect width="${W}" height="${H}" fill="url(#g)"/>
+<rect x="16" y="16" width="${W - 32}" height="${H - 32}" fill="none" stroke="#e6e9ee" stroke-width="1.5"/>
+<text class="t" x="32" y="46" fill="#f2b84b">ACTIVIDAD<tspan fill="rgba(230,233,238,.55)"> · ${calendar.totalContributions} CONTRIBUCIONES EN EL ÚLTIMO AÑO</tspan></text>
+<text class="t" x="${W - 32}" y="46" text-anchor="end" fill="rgba(230,233,238,.55)">SE ACTUALIZA CADA DÍA</text>
+<g transform="translate(32,${r(GY - TOP * s)}) scale(${r(s * 1000) / 1000})">`
+    : "";
+  const close = theme.card ? "</g>" : "";
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${label}">
 <style>
+.t{font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:9px;letter-spacing:1.6px}
 .f{fill:${theme.flash};opacity:0;animation:flash ${r(T)}s linear infinite}
 @keyframes flash{0%{opacity:.95}${flashEnd}%{opacity:0}100%{opacity:0}}
 .bot{animation:path ${r(T)}s infinite,fade ${r(T)}s linear infinite}
@@ -153,9 +174,11 @@ function render(theme) {
 @keyframes squash{0%{transform:scale(1.15,.8)}${((DWELL / STEP) * 100).toFixed(1)}%{transform:scale(1,1)}55%{transform:scale(.92,1.08)}100%{transform:scale(1,1)}}
 @media (prefers-reduced-motion:reduce){.bot,.body,.f{animation:none}.bot{transform:translate(${r(last.x)}px,${r(last.y)}px)}}
 </style>
+${open}
 ${cells}
 ${flashes}
 <g class="bot"><g transform="translate(${-SW / 2},${-SH})"><g class="body">${sprite}</g></g></g>
+${close}
 </svg>`;
 }
 

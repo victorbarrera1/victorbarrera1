@@ -1,89 +1,52 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/victorbarrera1/victorbarrera1/output/jumper-dark.svg">
-  <img alt="Animated contribution graph: a pixel robot hops across my last year of contributions" src="https://raw.githubusercontent.com/victorbarrera1/victorbarrera1/output/jumper.svg" width="100%">
-</picture>
-
-<div align="center">
-
-# Victor Barrera 
-
-**Computer Science & Telecommunications Engineering student @ UDP** · Founder of **DokiHardware**<br>
-I build full-stack products and AI agents that real people use, from university chatbots to pharmacy e-commerce.<br>
-🥇 **1st place Chile · Dev3pack Global Hackathon 2026**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victorbarrera1/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:victor.barreraa33@gmail.com)
-[![DokiHardware](https://img.shields.io/badge/dokihardware.cl-111?style=flat&logo=googlechrome&logoColor=white)](https://www.dokihardware.cl)
-![Location](https://img.shields.io/badge/Santiago,_Chile-0039A6?style=flat)
-
-</div>
-
----
-
-## 🏆 Hackathons
-
-### 🥇 1st place Chile · Dev3pack Global Hackathon 2026 · Remedio Seguro
-
-**Build Station Santiago · Prize: US$500 + accelerator program**
-
-> A voice agent that buys medicines for older people, inside spending limits their family sets on Solana.
-
-By 2028 Chile will have more people over 64 than children under 15. Older people overpay for medicines, struggle with apps and are frequent scam targets, and their families don't want to hand over a card.
-
-- **The family sets the rules once, on-chain:** budget per period, cap per purchase, allowed pharmacies and allowed medicines. The money sits in a vault owned by our own Anchor program.
-- **The older person only talks.** An ElevenLabs voice agent (Chilean Spanish) hears the request, compares price and stock across Cruz Verde, Ahumada and Salcobrand (read with Firecrawl, stored in Supabase) and proposes the cheapest pharmacy with stock.
-- **After a spoken "sí", the agent pays.** The program checks 8 rules before every payment, so even a wrong or manipulated AI can't spend outside the family's policy. The family can pause it or close it and get every peso back.
-
-[**Live demo**](https://dev3pack-hackathon.vercel.app) (guest mode, no wallet needed) · [**Demo video**](https://youtu.be/MocTp0xwtdk) · [**Source**](https://github.com/sxbast1anCZ/dev3pack-hackathon) · [**Project page**](https://app.dev3pack.xyz/hackathon/projects/jx79e26qw14dyvwxbmwcrc5d8x8k4xhb)
-
-`Solana` `Anchor (Rust)` `ElevenLabs` `Firecrawl` `Supabase` `TypeScript` `Vercel`
-
-Built in 36 hours with [@sxbast1anCZ](https://github.com/sxbast1anCZ), [@kingrxben](https://github.com/kingrxben) and [@LucianoGonz](https://github.com/LucianoGonz).
-
----
-
-## 🚀 In production
-
-| Project | What it is | Stack | Link |
-|---|---|---|---|
-| **[EIT UDP Virtual Assistant](https://github.com/victorbarrera1/asistente-eit)** | AI chatbot that answers students' questions about internships, graduation, regulations, labs and student welfare. Fully **on-premise RAG** on the university's GPU server: no third-party API costs and no data leaving campus. Projected to serve 1,000+ students. | Qwen 2.5 + BGE-M3 on Ollama · Supabase pgvector · Node.js scraper · React · Dokku + GitLab CI | [Repo](https://github.com/victorbarrera1/asistente-eit) |
-| **Farmacia Real** | Full-stack pharmacy site: catalog with branch-level stock synced from the Lioren ERP, admin panel, role-based auth, WhatsApp quotes and AI classification of customer inquiries. | React · TypeScript · Express · Cloudflare Workers · Supabase/PostgreSQL | [farmaciareal.cl](https://www.farmaciareal.cl) |
-| **Roast Coffee** | Website for a coffee shop, delivered end to end as a client project. Fast and SEO-friendly. | Astro · JavaScript · CSS | [roastcoffee.cl](https://roastcoffee.cl) |
-| **DokiHardware** | My business: web platforms for local shops (barbershops, salons, restaurants, pharmacies, cafés) plus hardware diagnostics and repair. | Web dev · SEO · Hardware | [dokihardware.cl](https://www.dokihardware.cl) |
-
-## 🛠️ More projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| **[Act-IA + PassLink](https://github.com/victorbarrera1/docencia_ia_udp)** · [demo](https://docencia-ia-udp.vercel.app) | AI agents for university teaching (feedback on iterative assignments) and an anti-fraud attendance system, built with CREA-UDP for the *Fondo Estudiantil Talento IA*. | TypeScript · Python · PostgreSQL · Multi-agent |
-| **[TurnosChile](https://github.com/victorbarrera1/TurnosChile)** | Watches government appointment slots (Registro Civil, SII, SEREMI…) and emails you when one opens. | Next.js · Prisma · Supabase · Puppeteer · Resend |
----
-
-## 🎤 Speaking
-
-**Seminario IA y Tecnologías Disruptivas · July 2026.** Selected to represent UDP's Faculty of Engineering in the *Reto de Pitch* ("The New Generation"), pitching the EIT UDP Virtual Assistant. Organized by Nodo Zero and MBA USACH.
-
-## 💼 Experience
-
-- **DokiHardware · Founder & Lead Developer** (2024 – now). Web platforms for local businesses, from requirements to deploy, SEO and maintenance.
-- **Outlier · AI Model Trainer** (2024 – 2025). Multilingual LLM fine-tuning and evaluation (English and Portuguese → Spanish).
-
-## 🧰 Stack
-
-**Languages** TypeScript · JavaScript · Python · Java · C++  · SQL<br>
-**Frontend** React · Next.js · Astro · Vite · Tailwind CSS · TanStack<br>
-**Backend** Node.js · Express · Cloudflare Workers · REST APIs · Prisma<br>
-**Data** PostgreSQL · Supabase · pgvector · SQLite<br>
-**AI** RAG · Ollama · Qwen · voice agents (ElevenLabs) · YOLOv8 · web scraping (Puppeteer, Firecrawl)<br>
-**Web3** Solana · Anchor<br>
-**Infra** Vercel · Docker · Dokku · GitLab CI · GitHub Actions · 
+<img src="./assets/header.svg" width="100%" alt="Victor Barrera. Full stack y agentes de IA. Ingeniería Civil en Informática y Telecomunicaciones, UDP, Santiago, Chile. Fundador de DokiHardware. Primer lugar en Chile en la Dev3pack Global Hackathon 2026." />
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,react,nextjs,astro,vite,tailwind,nodejs,express,cloudflare,postgres,supabase,prisma,sqlite,docker,vercel,gitlab,git&perline=12" alt="Tech stack icons" />
+  <a href="https://www.linkedin.com/in/victorbarrera1/"><img src="https://img.shields.io/badge/LINKEDIN-victorbarrera1-f2b84b?style=flat-square&labelColor=2a2e34" alt="LinkedIn: victorbarrera1" /></a>
+  <a href="mailto:victor.barreraa33@gmail.com"><img src="https://img.shields.io/badge/EMAIL-escr%C3%ADbeme-e6e9ee?style=flat-square&labelColor=2a2e34" alt="Email" /></a>
+  <a href="https://www.dokihardware.cl"><img src="https://img.shields.io/badge/WEB-dokihardware.cl-e6e9ee?style=flat-square&labelColor=2a2e34" alt="dokihardware.cl" /></a>
 </p>
 
-**Languages spoken** Spanish (native) · English (advanced) · Portuguese (basic)
+<img src="./assets/hackathon.svg" width="100%" alt="Primer lugar en Chile en la Dev3pack Global Hackathon 2026 con Remedio Seguro: un agente de voz pide losartán, compara Cruz Verde (1.890 pesos) y Salcobrand (2.287), propone Cruz Verde, recibe un sí y paga en Solana devnet tras revisar las 8 reglas de la familia." />
 
----
+### 🥇 Dev3pack Global Hackathon 2026 · 1er lugar Chile
 
-<div align="center"><sub>Building something or hiring? <a href="mailto:victor.barreraa33@gmail.com">Write me</a>.</sub></div>
+Agente de voz que compra remedios para personas mayores dentro de los límites que pone su familia. Compara precios en Cruz Verde, Ahumada y Salcobrand, propone la opción más barata con stock y paga solo después de un "sí" hablado. Un programa en Solana revisa cada regla antes del pago, así que aunque engañen a la IA, no puede gastar fuera de la política. Premio: **US$500 + programa de aceleración**.
+
+<a href="https://dev3pack-hackathon.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20DEMO-en%20vivo-f2b84b?style=flat-square&labelColor=2a2e34" alt="Demo en vivo" /></a>
+<a href="https://youtu.be/MocTp0xwtdk"><img src="https://img.shields.io/badge/VIDEO-demo-e6e9ee?style=flat-square&labelColor=2a2e34" alt="Video de la demo" /></a>
+<a href="https://github.com/sxbast1anCZ/dev3pack-hackathon"><img src="https://img.shields.io/badge/REPO-dev3pack--hackathon-e6e9ee?style=flat-square&labelColor=2a2e34" alt="Repositorio" /></a>
+<a href="https://app.dev3pack.xyz/hackathon/projects/jx79e26qw14dyvwxbmwcrc5d8x8k4xhb"><img src="https://img.shields.io/badge/DEV3PACK-proyecto-e6e9ee?style=flat-square&labelColor=2a2e34" alt="Página del proyecto en Dev3pack" /></a>
+
+`Solana · Anchor` `ElevenLabs` `Firecrawl` `Supabase` `TypeScript` `Vercel` · Equipo Kizaso con [@sxbast1anCZ](https://github.com/sxbast1anCZ), [@kingrxben](https://github.com/kingrxben) y [@LucianoGonz](https://github.com/LucianoGonz).
+
+<br />
+
+<img src="./assets/produccion.svg" width="100%" alt="En producción: Asistente EIT UDP, chatbot con RAG on-premise; Farmacia Real, sitio full stack con stock por sucursal; Roast Coffee, sitio de cafetería en Astro; DokiHardware, mi negocio de desarrollo web y reparación de hardware." />
+
+<a href="https://github.com/victorbarrera1/asistente-eit"><img src="https://img.shields.io/badge/ASISTENTE%20EIT-repo-f2b84b?style=flat-square&labelColor=2a2e34" alt="Asistente EIT: repositorio" /></a>
+<a href="https://www.farmaciareal.cl"><img src="https://img.shields.io/badge/FARMACIA%20REAL-farmaciareal.cl-f2b84b?style=flat-square&labelColor=2a2e34" alt="farmaciareal.cl" /></a>
+<a href="https://roastcoffee.cl"><img src="https://img.shields.io/badge/ROAST%20COFFEE-roastcoffee.cl-f2b84b?style=flat-square&labelColor=2a2e34" alt="roastcoffee.cl" /></a>
+<a href="https://www.dokihardware.cl"><img src="https://img.shields.io/badge/DOKIHARDWARE-dokihardware.cl-f2b84b?style=flat-square&labelColor=2a2e34" alt="dokihardware.cl" /></a>
+
+<br />
+
+<img src="./assets/proyectos.svg" width="100%" alt="Más proyectos: Savia, PWA de invernadero; Act-IA y PassLink, agentes de IA para docencia; TurnosChile, monitor de horas para trámites; MaldOps, gestión de campañas; Invernadero IoT; laboratorios de estructuras de datos en Java." />
+
+<a href="https://desarrollo-virid.vercel.app"><img src="https://img.shields.io/badge/SAVIA-demo-f2b84b?style=flat-square&labelColor=2a2e34" alt="Savia: demo" /></a>
+<a href="https://docencia-ia-udp.vercel.app"><img src="https://img.shields.io/badge/ACT--IA-demo-f2b84b?style=flat-square&labelColor=2a2e34" alt="Act-IA: demo" /></a>
+<a href="https://github.com/victorbarrera1/TurnosChile"><img src="https://img.shields.io/badge/TURNOSCHILE-repo-e6e9ee?style=flat-square&labelColor=2a2e34" alt="TurnosChile: repositorio" /></a>
+<a href="https://github.com/victorbarrera1/maldOps"><img src="https://img.shields.io/badge/MALDOPS-repo-e6e9ee?style=flat-square&labelColor=2a2e34" alt="MaldOps: repositorio" /></a>
+<a href="https://github.com/victorbarrera1/gestion-invernadero"><img src="https://img.shields.io/badge/INVERNADERO-repo-e6e9ee?style=flat-square&labelColor=2a2e34" alt="Invernadero IoT: repositorio" /></a>
+<a href="https://github.com/victorbarrera1/WEB-CRAWLER"><img src="https://img.shields.io/badge/EDA-repo-e6e9ee?style=flat-square&labelColor=2a2e34" alt="EDA en Java: repositorio" /></a>
+
+<br />
+
+<img src="./assets/recorrido.svg" width="100%" alt="Recorrido: noviembre 2026, primer lugar Chile en Dev3pack; julio 2026, pitch en el Seminario IA y Tecnologías Disruptivas; desde abril 2026, creador del Asistente EIT UDP; desde 2025, Ingeniería Civil en Informática y Telecomunicaciones en la UDP; desde 2024, fundador de DokiHardware; 2024 a 2025, AI model trainer en Outlier." />
+
+<br />
+
+<img src="./assets/stack.svg" width="100%" alt="Stack. Front: React, Next.js, Astro, TypeScript, Vite, Tailwind CSS, TanStack. Back y datos: Node.js, Express, Cloudflare Workers, Supabase, PostgreSQL con pgvector, Prisma, SQLite. IA e infraestructura: RAG con Ollama y Qwen, ElevenLabs, Firecrawl, Puppeteer, Solana con Anchor, Docker, Dokku, Vercel, GitLab CI, ESP32, Raspberry Pi." />
+
+<br />
+
+<img src="https://raw.githubusercontent.com/victorbarrera1/victorbarrera1/output/actividad.svg" width="100%" alt="Actividad: calendario de contribuciones en GitHub del último año, con un robot pixelado que salta por las semanas." />
