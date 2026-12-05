@@ -1,10 +1,4 @@
-<img src="./assets/header.svg" width="100%" alt="Victor Barrera. Full stack y agentes de IA. Ingeniería Civil en Informática y Telecomunicaciones, UDP, Santiago, Chile. Fundador de DokiHardware. Primer lugar en Chile en la Dev3pack Global Hackathon 2026." />
 
-<p>
-  <a href="https://www.linkedin.com/in/victorbarrera1/"><img src="https://img.shields.io/badge/LINKEDIN-victorbarrera1-f2b84b?style=flat-square&labelColor=2a2e34" alt="LinkedIn: victorbarrera1" /></a>
-  <a href="mailto:victor.barreraa33@gmail.com"><img src="https://img.shields.io/badge/EMAIL-escr%C3%ADbeme-e6e9ee?style=flat-square&labelColor=2a2e34" alt="Email" /></a>
-  <a href="https://www.dokihardware.cl"><img src="https://img.shields.io/badge/WEB-dokihardware.cl-e6e9ee?style=flat-square&labelColor=2a2e34" alt="dokihardware.cl" /></a>
-</p>
 
 <img src="./assets/hackathon.svg" width="100%" alt="Primer lugar en Chile en la Dev3pack Global Hackathon 2026 con Remedio Seguro: un agente de voz pide losartán, compara Cruz Verde (1.890 pesos) y Salcobrand (2.287), propone Cruz Verde, recibe un sí y paga en Solana devnet tras revisar las 8 reglas de la familia." />
 
@@ -21,21 +15,8 @@ Agente de voz que compra remedios para personas mayores dentro de los límites q
 
 <br />
 
-<img src="./assets/produccion.svg" width="100%" alt="En producción: Asistente EIT UDP, chatbot con RAG on-premise; Farmacia Real, sitio full stack con stock por sucursal; Roast Coffee, sitio de cafetería en Astro; DokiHardware, mi negocio de desarrollo web y reparación de hardware." />
-
-<a href="https://github.com/victorbarrera1/asistente-eit"><img src="https://img.shields.io/badge/ASISTENTE%20EIT-repo-f2b84b?style=flat-square&labelColor=2a2e34" alt="Asistente EIT: repositorio" /></a>
-<a href="https://www.farmaciareal.cl"><img src="https://img.shields.io/badge/FARMACIA%20REAL-farmaciareal.cl-f2b84b?style=flat-square&labelColor=2a2e34" alt="farmaciareal.cl" /></a>
-<a href="https://roastcoffee.cl"><img src="https://img.shields.io/badge/ROAST%20COFFEE-roastcoffee.cl-f2b84b?style=flat-square&labelColor=2a2e34" alt="roastcoffee.cl" /></a>
-<a href="https://www.dokihardware.cl"><img src="https://img.shields.io/badge/DOKIHARDWARE-dokihardware.cl-f2b84b?style=flat-square&labelColor=2a2e34" alt="dokihardware.cl" /></a>
 
 <br />
 
 <img src="./assets/recorrido.svg" width="100%" alt="Recorrido: noviembre 2026, primer lugar Chile en Dev3pack; julio 2026, pitch en el Seminario IA y Tecnologías Disruptivas; desde abril 2026, creador del Asistente EIT UDP; desde 2025, Ingeniería Civil en Informática y Telecomunicaciones en la UDP; desde 2020, fundador de DokiHardware; 2024 a 2025, AI model trainer en Outlier." />
 
-<br />
-
-<img src="./assets/stack.svg" width="100%" alt="Stack. Front: React, Next.js, Astro, TypeScript, Vite, Tailwind CSS, TanStack. Back y datos: Node.js, Express, Cloudflare Workers, Supabase, PostgreSQL con pgvector, Prisma, SQLite. IA e infraestructura: RAG con Ollama y Qwen, ElevenLabs, Firecrawl, Puppeteer, Solana con Anchor, Docker, Dokku, Vercel, GitLab CI, ESP32, Raspberry Pi." />
-
-<br />
-
-<img src="https://raw.githubusercontent.com/victorbarrera1/victorbarrera1/output/actividad.svg" width="100%" alt="Actividad: calendario de contribuciones en GitHub del último año, con un robot pixelado que salta por las semanas." />
