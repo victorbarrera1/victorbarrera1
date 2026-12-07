@@ -346,6 +346,116 @@ const cards = {};
   );
 }
 
+// ---------- navidad (ASCII tree with colour-cycling lights) ----------
+{
+  const H = 552;
+  const cx = W / 2;
+  const panel = { x: 32, y: 64, w: 776, h: 456 };
+
+  // One row per tier of branches. n is the number of characters inside `/_..._\`.
+  // A few of those characters are lights instead of needles.
+  const lightPlan = new Map([
+    [3, [[1, "o"]]],
+    [4, [[2, "@"]]],
+    [5, [[3, "+"]]],
+    [6, [[2, "O"]]],
+    [7, [[4, "o"]]],
+    [8, [[2, "@"], [5, "+"]]],
+    [9, [[6, "O"]]],
+    [10, [[3, "+"], [7, "o"]]],
+    [11, [[4, "@"], [8, "o"]]],
+  ]);
+
+  const lights = [];
+  const tree = []; // each row: [{ ch, cls }]
+
+  // Star at the top.
+  tree.push([{ ch: "*", cls: "star" }]);
+
+  for (let n = 0; n <= 11; n++) {
+    const inner = Array.from({ length: n }, (_, i) => ({ ch: "*", cls: i % 2 ? "nd2" : "nd" }));
+    for (const [at, ch] of lightPlan.get(n) || []) {
+      const cls = `lt${lights.length}`;
+      lights.push({ cls, ch });
+      inner[at] = { ch, cls: `lt ${cls}` };
+    }
+
+    const row = [{ ch: "/", cls: "br" }, { ch: "_", cls: "br" }];
+    if (n === 0) {
+      row.push({ ch: "\\", cls: "br" });
+    } else {
+      inner.forEach((c, i) => {
+        row.push(c);
+        if (i < n - 1) row.push({ ch: "_", cls: "br" });
+      });
+      row.push({ ch: "_", cls: "br" }, { ch: "\\", cls: "br" });
+    }
+    tree.push(row);
+  }
+
+  // Trunk.
+  tree.push(["|", "|", "|"].map((ch) => ({ ch, cls: "trunk" })));
+  tree.push(["|", "|", "|"].map((ch) => ({ ch, cls: "trunk" })));
+
+  const textLine = (chars, y, cls = "") => {
+    let s = `<text x="${cx}" y="${y}" text-anchor="middle" class="tree${cls ? ` ${cls}` : ""}" xml:space="preserve">`;
+    for (const { ch, cls: c } of chars) {
+      if (!c) s += ch === "&" ? "&amp;" : ch;
+      else s += `<tspan class="${c}">${ch === "&" ? "&amp;" : ch}</tspan>`;
+    }
+    return s + "</text>";
+  };
+
+  let b = `<text class="a h" x="32" y="46">NAVIDAD · VB-XMAS</text>
+<text class="d h" x="${W - 32}" y="46" text-anchor="end">SANTIAGO, CL · 25 DIC 2026</text>
+<rect class="ln" x="${panel.x}" y="${panel.y}" width="${panel.w}" height="${panel.h}"/>
+<defs><radialGradient id="halo"><stop offset="0" stop-color="#f2b84b" stop-opacity=".1"/><stop offset="1" stop-color="#f2b84b" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="${cx}" cy="292" rx="252" ry="208" fill="url(#halo)"/>
+<text class="d h" x="48" y="86">ÁRBOL.ASCII · UTF-8</text>
+<text class="d h" x="776" y="86" text-anchor="end">LUCES · ON</text>
+<circle class="live" cx="787" cy="83" r="3.5" fill="${ACC}"/>`;
+
+  // Faint ASCII snow on both sides of the tree.
+  const flakes = [
+    [64, 132, ".", "sn"], [116, 178, "+", "snw"], [78, 238, "'", "sn"], [152, 286, ".", "sn"],
+    [92, 352, "+", "snw"], [170, 408, ".", "sn"], [196, 152, ".", "sn"], [58, 424, "'", "sn"],
+    [674, 140, ".", "sn"], [748, 186, "+", "snw"], [700, 242, "'", "sn"], [772, 300, ".", "sn"],
+    [664, 346, "+", "snw"], [724, 404, ".", "sn"], [638, 186, ".", "sn"], [782, 438, "'", "sn"],
+  ];
+  flakes.forEach(([x, y, ch, cls], i) => {
+    const tw = i % 3 === 0 ? " tw" : "";
+    b += `<text class="${cls}${tw}" x="${x}" y="${y}" text-anchor="middle" style="font-size:${i % 2 ? 12 : 10}px;${i % 3 === 0 ? `animation-delay:-${(i * 0.7).toFixed(1)}s` : ""}">${ch}</text>`;
+  });
+
+  b += "\n" + tree.map((row, i) => textLine(row, 118 + i * 23)).join("\n");
+  b += `
+<text class="cap" x="${cx}" y="478" text-anchor="middle">* FELIZ NAVIDAD *</text>
+<text class="d h" x="${cx}" y="500" text-anchor="middle">VICTOR BARRERA · SANTIAGO DE CHILE</text>`;
+
+  const delays = [-0.3, -1.7, -3.1, -0.9, -2.5, -4.3, -1.2, -3.7, -5.2, -2.0, -4.8, -0.6];
+  const durations = [6.4, 7.1, 6.8, 7.6, 6.2, 7.4, 6.6, 7.2, 6.9, 7.8, 6.5, 7.0];
+  let lightStyle = `.tree{font-size:21px;letter-spacing:0}
+.br{fill:#2a9d63}.nd{fill:#4ade80}.nd2{fill:#35b374}.trunk{fill:#9a6b3f}
+.lt{fill:#ffd166;color:#ffd166;font-weight:700;filter:drop-shadow(0 0 4px currentColor);animation:xmas 7s linear infinite}
+@keyframes xmas{0%,100%{fill:#ff4d4d;color:#ff4d4d}12.5%{fill:#ff8a3d;color:#ff8a3d}25%{fill:#ffd166;color:#ffd166}37.5%{fill:#7bf59a;color:#7bf59a}50%{fill:#4dd8ff;color:#4dd8ff}62.5%{fill:#5b8cff;color:#5b8cff}75%{fill:#b18cff;color:#b18cff}87.5%{fill:#ff7ad9;color:#ff7ad9}}
+.star{fill:${ACC};font-size:26px;font-weight:700;filter:drop-shadow(0 0 8px rgba(242,184,75,.9));animation:starp 2.6s ease-in-out infinite alternate}
+@keyframes starp{from{fill:${ACC}}to{fill:#fff2bf}}
+.cap{fill:${ACC};font-size:18px;font-weight:600;letter-spacing:2.4px}
+.sn{fill:rgba(230,233,238,.2)}.snw{fill:rgba(242,184,75,.32)}
+.tw{animation:tw 5s ease-in-out infinite alternate}@keyframes tw{from{opacity:.2}to{opacity:.85}}
+.live{animation:lv 1.2s steps(1) infinite}@keyframes lv{50%{opacity:.25}}`;
+  lights.forEach((l, i) => {
+    lightStyle += `.${l.cls}{animation-delay:${delays[i % delays.length]}s;animation-duration:${durations[i % durations.length]}s}`;
+  });
+
+  cards.navidad = svg(
+    H,
+    "Árbol de Navidad en ASCII con luces que cambian de color, sobre un panel oscuro al estilo ficha técnica. Feliz Navidad de Victor Barrera, Santiago de Chile.",
+    b,
+    lightStyle,
+  );
+}
+
 mkdirSync(OUT, { recursive: true });
 for (const [name, content] of Object.entries(cards)) {
   writeFileSync(`${OUT}/${name}.svg`, content);
