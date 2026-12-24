@@ -39,9 +39,9 @@ text{white-space:pre;font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Men
 
 const REDUCED = `@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}`;
 
-function svg(h, label, body, extraStyle = "") {
+function svg(h, label, body, extraStyle = "", reduced = REDUCED) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${h}" viewBox="0 0 ${W} ${h}" role="img" aria-label="${esc(label)}">
-<style>${BASE_STYLE}${extraStyle}${REDUCED}</style>
+<style>${BASE_STYLE}${extraStyle}${reduced}</style>
 <defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="rgba(230,233,238,.06)"/></pattern></defs>
 <rect width="${W}" height="${h}" fill="${BG}"/><rect width="${W}" height="${h}" fill="url(#g)"/>
 <rect class="ln" x="16" y="16" width="${W - 32}" height="${h - 32}"/>
@@ -448,11 +448,16 @@ const cards = {};
     lightStyle += `.${l.cls}{animation-delay:${delays[i % delays.length]}s;animation-duration:${durations[i % durations.length]}s}`;
   });
 
+  // With reduced motion the lights still change colour (slower, without twinkle or pulsing):
+  // the colour cycle is the point of the card, so it is kept; blinking and pulsing are not.
+  const REDUCED_XMAS = `@media (prefers-reduced-motion:reduce){.lt{animation-duration:14s!important}.star,.live,.tw{animation:none!important}.live,.tw{opacity:1!important}}`;
+
   cards.navidad = svg(
     H,
     "Árbol de Navidad en ASCII con luces que cambian de color, sobre un panel oscuro al estilo ficha técnica. Feliz Navidad de Victor Barrera, Santiago de Chile.",
     b,
     lightStyle,
+    REDUCED_XMAS,
   );
 }
 
