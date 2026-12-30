@@ -1,23 +1,52 @@
-<img src="./assets/header.svg" width="100%" alt="Víctor Barrera, estudiante de Ingeniería Civil Informática en la UDP; desarrollo full stack y agentes de IA, Santiago de Chile." />
+<p align="center">
+  <img src="./assets/ai-engineering-profile.svg" width="100%" alt="Víctor Barrera — AI engineering and agentic systems. From prompts to measurable loops." />
+</p>
 
-Estudiante de Ingeniería Civil en Informática y Telecomunicaciones en la UDP. Me interesa la investigación en IA, los agentes y las herramientas open source: de prompts a loops, con experimentos que cualquiera pueda reproducir.
+<p align="center">
+  <a href="https://www.linkedin.com/in/victorbarrera1/">LinkedIn</a> · <a href="https://github.com/victorbarrera1?tab=repositories">Open-source projects</a> · <a href="https://github.com/victorbarrera1/asistente-eit">Selected work</a>
+</p>
 
-<img src="./assets/hackathon.svg" width="100%" alt="Primer lugar en Chile en la Dev3pack Global Hackathon 2026 con Remedio Seguro: un agente de voz pide losartán, compara Cruz Verde (1.890 pesos) y Salcobrand (2.287), propone Cruz Verde, recibe un sí y paga en Solana devnet tras revisar las 8 reglas de la familia." />
+## AI engineering, with an experimental mindset
 
-### 🥇 Dev3pack Global Hackathon 2026 · 1er lugar Chile
+I'm Víctor, a computer engineering student at Universidad Diego Portales in Santiago, Chile, entering my third year. I'm interested in building AI systems that can be evaluated, inspected and improved, rather than simply prompted.
 
-Agente de voz que compra remedios para personas mayores dentro de los límites que pone su familia. Compara precios en Cruz Verde, Ahumada y Salcobrand, propone la opción más barata con stock y paga solo después de un "sí" hablado. Un programa en Solana revisa cada regla antes del pago, así que aunque engañen a la IA, no puede gastar fuera de la política. Premio: **US$500 + programa de aceleración**.
+My current focus is **agent orchestration, RAG, model evaluation and local-first software**. I believe the interesting question isn't just which model is strongest, but how to design the loop around it: when to delegate, how to verify the result and when to stop.
 
-<a href="https://dev3pack-hackathon.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20DEMO-en%20vivo-f2b84b?style=flat-square&labelColor=2a2e34" alt="Demo en vivo" /></a>
-<a href="https://youtu.be/MocTp0xwtdk"><img src="https://img.shields.io/badge/VIDEO-demo-e6e9ee?style=flat-square&labelColor=2a2e34" alt="Video de la demo" /></a>
-<a href="https://github.com/sxbast1anCZ/dev3pack-hackathon"><img src="https://img.shields.io/badge/REPO-dev3pack--hackathon-e6e9ee?style=flat-square&labelColor=2a2e34" alt="Repositorio" /></a>
-<a href="https://app.dev3pack.xyz/hackathon/projects/jx79e26qw14dyvwxbmwcrc5d8x8k4xhb"><img src="https://img.shields.io/badge/DEV3PACK-proyecto-e6e9ee?style=flat-square&labelColor=2a2e34" alt="Página del proyecto en Dev3pack" /></a>
+## Selected work
 
-`Solana · Anchor` `ElevenLabs` `Firecrawl` `Supabase` `TypeScript` `Vercel` · Equipo con [@sxbast1anCZ](https://github.com/sxbast1anCZ), [@kingrxben](https://github.com/kingrxben) y [@LucianoGonz](https://github.com/LucianoGonz).
+| Project | Engineering focus | Evidence / outcome |
+|---|---|---|
+| [Asistente EIT](https://github.com/victorbarrera1/asistente-eit) | Retrieval-augmented campus knowledge assistant | Local inference and information retrieval |
+| [SplitProof](https://github.com/victorbarrera1/splitproof) | Evaluation design and data leakage | 10,299 observations: 98.44% random-row accuracy vs. 95.16% on unseen subjects |
+| [AgentGate](https://github.com/victorbarrera1/agentgate) | Agent permissions and human approval | Synthetic demo: changing a previously approved CLP 85,000 action to CLP 85,001 blocks execution |
+| [VectorSeal](https://github.com/victorbarrera1/vectorseal) | Embedding compatibility and retrieval | On a 48-card corpus, Recall@3 fell from 89.6% to 77.1% when encoders were mixed |
+| [LoopStarter](https://github.com/victorbarrera1/loopstarter) + [LoopTrace](https://github.com/victorbarrera1/looptrace) | Agent execution loops and observability | Reproducible synthetic runs, retry budgets and interoperable traces |
+| [arranca](https://github.com/victorbarrera1/arranca) | Developer education | Interactive Spanish terminal tutorial for learning coding agents |
 
-<br />
+The experiments above are intentionally scoped; synthetic runs and small benchmarks are not production validation. Every project is an opportunity to document both the result and what it cannot establish.
 
+## What I work with
 
-<br />
+| Layer | Tools |
+|---|---|
+| AI & evaluation | RAG · embeddings · local LLMs · retrieval evaluation · agent workflows |
+| Application | Python · TypeScript · React · Node.js |
+| Data & infrastructure | PostgreSQL · pgvector · Supabase · Docker · Git |
 
-<img src="./assets/recorrido.svg" width="100%" alt="Recorrido: noviembre 2026, primer lugar Chile en Dev3pack; julio 2026, pitch en el Seminario IA y Tecnologías Disruptivas; desde abril 2026, creador del Asistente EIT UDP; desde 2025, Ingeniería Civil en Informática y Telecomunicaciones en la UDP; desde 2020, fundador de DokiHardware; 2024 a 2025, AI model trainer en Outlier." />
+## Recognition
+
+**1st place in Chile · Dev3pack Global Hackathon 2026**
+
+Built Remedio Seguro with my team: a voice-assisted medication purchasing concept with policy-bound approval and a Solana devnet payment demo.
+
+[Live demo](https://dev3pack-hackathon.vercel.app) · [Video](https://youtu.be/MocTp0xwtdk) · [Source](https://github.com/sxbast1anCZ/dev3pack-hackathon) · [Project entry](https://app.dev3pack.xyz/hackathon/projects/jx79e26qw14dyvwxbmwcrc5d8x8k4xhb)
+
+Team: [@sxbast1anCZ](https://github.com/sxbast1anCZ), [@kingrxben](https://github.com/kingrxben) and [@LucianoGonz](https://github.com/LucianoGonz).
+
+## Currently exploring
+
+- Comparing strong orchestrators and lower-cost workers against single-model baselines.
+- Evaluating agent reliability, abstention and cost per successful task.
+- Turning research questions into reproducible open-source experiments.
+
+I'm always interested in learning from researchers and engineers working on applied AI systems. Connect with me on [LinkedIn](https://www.linkedin.com/in/victorbarrera1/).

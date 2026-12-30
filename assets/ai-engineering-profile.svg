@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Víctor Barrera — AI engineering and agentic systems</title>
+<desc id="desc">A dark engineering portfolio banner with a diagram showing plan, execute and evaluate in a feedback loop.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e32"/><stop offset="1" stop-color="#0a111f"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ba7d0" stroke-opacity=".07"/></pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#66e8ce"/></marker>
+</defs>
+<rect x="1" y="1" width="1198" height="338" rx="20" fill="url(#bg)" stroke="#263a51" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="336" rx="19" fill="url(#grid)"/>
+<rect x="40" y="38" width="5" height="33" rx="2.5" fill="#66e8ce"/>
+<text x="58" y="58" fill="#66e8ce" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="2">ENGINEERING / RESEARCH / OPEN SOURCE</text>
+<text x="40" y="132" fill="#f3f7ff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="62" font-weight="730" letter-spacing="-2">VÍCTOR BARRERA</text>
+<text x="43" y="179" fill="#a7bad5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="24" font-weight="500">AI engineering &amp; agentic systems</text>
+<text x="43" y="217" fill="#d1dfef" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="19">From prompts to measurable loops.</text>
+<path d="M44 252H622" stroke="#354962"/>
+<circle cx="49" cy="281" r="5" fill="#66e8ce"/>
+<text x="65" y="287" fill="#b4c7df" font-family="Menlo,Consolas,monospace" font-size="14">UDP · COMPUTER ENGINEERING · SANTIAGO, CL</text>
+<rect x="670" y="38" width="490" height="264" rx="15" fill="#101c2a" stroke="#31465d"/>
+<text x="695" y="70" fill="#96acc7" font-family="Menlo,Consolas,monospace" font-size="13" letter-spacing="1.8">SYSTEM DESIGN</text>
+<text x="1115" y="70" text-anchor="end" fill="#66e8ce" font-family="Menlo,Consolas,monospace" font-size="12">01 / LOOP</text>
+<g fill="#16273b" stroke="#48637f">
+  <rect x="695" y="109" width="128" height="75" rx="9"/>
+  <rect x="851" y="109" width="128" height="75" rx="9"/>
+  <rect x="1007" y="109" width="128" height="75" rx="9"/>
+</g>
+<g stroke="#66e8ce" stroke-width="2" fill="none" marker-end="url(#arrow)">
+  <path d="M824 146H846"/><path d="M980 146H1002"/>
+  <path d="M1071 185V220Q1071 232 1059 232H771Q759 232 759 220V190" stroke-dasharray="5 5"/>
+</g>
+<g fill="#edf4ff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="19" font-weight="650" text-anchor="middle">
+  <text x="759" y="141">Plan</text><text x="915" y="141">Execute</text><text x="1071" y="141">Evaluate</text>
+</g>
+<g fill="#97aec9" font-family="Menlo,Consolas,monospace" font-size="12" text-anchor="middle">
+  <text x="759" y="164">orchestrator</text><text x="915" y="164">workers</text><text x="1071" y="164">evidence</text>
+</g>
+<rect x="847" y="221" width="136" height="23" rx="11.5" fill="#16273b" stroke="#488e87"/>
+<text x="915" y="237" text-anchor="middle" fill="#89efdc" font-family="Menlo,Consolas,monospace" font-size="12">retry / stop</text>
+<text x="695" y="278" fill="#97aec9" font-family="Menlo,Consolas,monospace" font-size="13">quality · cost · latency · reliability</text>
+</svg>
